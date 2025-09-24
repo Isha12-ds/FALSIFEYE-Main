@@ -1,0 +1,79 @@
+.walkthrough-panel {
+  background: linear-gradient(135deg, #1a1a1a, #2c2c2c);
+  border: 1px solid #444;
+  padding: 2rem;
+  border-radius: 12px;
+  color: #e0e0e0;
+  margin-bottom: 2rem;
+  box-shadow: 0 0 20px rgba(0, 188, 212, 0.2);
+  position: relative;
+  overflow: hidden;
+}
+
+.panel-title {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #00bcd4;
+  margin-bottom: 1rem;
+  border-bottom: 1px solid #333;
+  padding-bottom: 0.5rem;
+}
+
+.step-list {
+  list-style: none;
+  padding-left: 0;
+  margin: 0;
+}
+
+.step-item {
+  display: flex;
+  align-items: center;
+  margin-bottom: 1rem;
+  padding: 0.75rem 1rem;
+  background-color: #2a2a2a;
+  border-radius: 6px;
+  opacity: 0;
+  animation: fadeIn 0.8s ease forwards;
+}
+
+.step-number {
+  font-size: 1.1rem;
+  font-weight: bold;
+  color: #00bcd4;
+  margin-right: 1rem;
+  width: 24px;
+  text-align: center;
+}
+
+.step-text {
+  font-size: 1rem;
+  color: #f5f5f5;
+}
+
+.verify-button {
+  margin-top: 1.5rem;
+  padding: 0.75rem 1.5rem;
+  font-size: 1rem;
+  font-weight: 600;
+  background-color: #00bcd4;
+  color: #121212;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.verify-button:hover {
+  background-color: #0097a7;
+}
+
+@keyframes fadeIn {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+}

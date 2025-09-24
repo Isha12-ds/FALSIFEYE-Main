@@ -1,0 +1,25 @@
+.upload-portal {
+  border: 2px dashed #ff5252;
+  padding: 2rem;
+  text-align: center;
+  background-color: #1e1e1e;
+  border-radius: 12px;
+  margin-bottom: 2rem;
+  transition: 0.3s ease;
+}
+
+.upload-portal:hover {
+  background-color: #2a2a2a;
+  cursor: pointer;
+}
+
+.upload-label {
+  font-size: 1.2rem;
+  color: #f5f5f5;
+  display: block;
+  margin-bottom: 1rem;
+}
+
+.upload-input {
+  display: none;
+}
